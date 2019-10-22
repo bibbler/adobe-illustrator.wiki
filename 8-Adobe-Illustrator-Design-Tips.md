@@ -1,5 +1,3 @@
-# 8 ADOBE ILLUSTRATOR DESIGN TIPS
-
 ## The Width Tool
 > Shortcut key: Shift+W
 
